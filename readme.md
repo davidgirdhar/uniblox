@@ -1,6 +1,6 @@
 # Ecommerce Store API
 
-This is a simple ecommerce store backend built with Node.js and Express.js. It features APIs for managing user carts, checkout with automatic order discounts, admin operations for configuring discount rules, and JWT-based admin authorization.
+This is a simple ecommerce store backend built with Node.js and Express.js. It features APIs for managing user carts, checkout with automatic order discounts, admin operations for configuring discount rules.
 
 ## Features
 
@@ -8,9 +8,14 @@ This is a simple ecommerce store backend built with Node.js and Express.js. It f
 - Retrieve, update (by item ID), and delete items from cart
 - Checkout cart with *automatic* 10% discount on every nth order (configurable by admin)
 - Admin APIs to configure nth order discount and view order statistics
-- JWT-based admin authorization for secure access to admin routes
 - In-memory data store (no external database required)
 - Postman collection included for easy API testing
+
+## To Be
+
+- Going forward will add JWT based authentication and add authorization level for admins.
+- Use redis level locking for multiple instances. 
+- Move user id from request params.
 
 ## Project Structure
 
